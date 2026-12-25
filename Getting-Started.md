@@ -27,6 +27,8 @@ npm run build    # static export into ./out
 npm run serve    # serves ./out on http://localhost:3000 (npx serve)
 ```
 
+![The ZbudujKompa home page in dark mode](https://raw.githubusercontent.com/dawidolko/ZbudujKompa/main/docs/screenshots/home-dark.webp)
+
 ## Docker
 
 ```bash
